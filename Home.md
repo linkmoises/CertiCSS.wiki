@@ -2,4 +2,8 @@ Esta es la documentación oficial de **CertiCSS**, una aplicación diseñada esp
 
 ## Secciones de la documentación
 
-[[Sitio Web|Sitio Web]]
+- [[Sitio Web]]
+- [[Tablero]]
+    - [[Eventos]]
+    - [[Usuarios]]
+    - [[Plantillas]]
