@@ -1,0 +1,1 @@
+Es la página principal de la plataforma CertiCSS.
