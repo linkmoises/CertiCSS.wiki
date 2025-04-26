@@ -1,6 +1,6 @@
 Esta es la documentación oficial de **CertiCSS**, una aplicación diseñada específicamente para la gestión de eventos académicos del **Departamento Nacional de Docencia e Investigación** de la Caja de Seguro Social en Panamá. Aquí encontrarás guías, tutoriales y explicaciones detalladas sobre cómo utilizar todas las funcionalidades.
 
-## Secciones de la documentación
+## Documentación de plataforma
 
 - [[Sitio Web]]
 - [[Definiciones]]
@@ -12,3 +12,9 @@ Esta es la documentación oficial de **CertiCSS**, una aplicación diseñada esp
     - [[Plantillas]]
     - [[Herramientas]]
     - [[Métricas]]
+
+## Documentación de apoyo
+
+- [[Digitalización de firmas]]
+- [[Plantillas de certificados]]
+- [[Diseño de afiches de eventos]]
