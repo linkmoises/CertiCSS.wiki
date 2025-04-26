@@ -1,4 +1,4 @@
-Para comprender el funcionamiento del sitio web y sus respectivas secciones. Hay que estar claro en ciertas definiciones conceptuales y operativas que deben estar estandarizadas para nuestros fines y que todos hablemos el mismo idioma y podamos interpretar indicadores en su momento.
+Para comprender el funcionamiento del sitio web y la estructura de sus distintas secciones, es necesario establecer definiciones conceptuales y operativas estandarizadas. Esto permitirá que todos los usuarios y administradores utilicen un lenguaje común, facilitando la correcta interpretación de los indicadores y métricas asociados en fases posteriores.
 
 ## Roles de usuario
 
