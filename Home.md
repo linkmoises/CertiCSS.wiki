@@ -4,7 +4,6 @@ Esta es la documentación oficial de **CertiCSS**, una aplicación diseñada esp
 
 - [[Sitio Web]]
 - [[Definiciones]]
-- [[Definición operativa de variables]]
 - [[Tablero]]
     - [[Eventos]]
     - [[Eventos Digitales]]
@@ -17,6 +16,9 @@ Esta es la documentación oficial de **CertiCSS**, una aplicación diseñada esp
     - [[Crear evento]]
     - [[Crear usuario]]
     - [[Preregistrar participante]]
+- [[Contenidos]]
+    - [[Repositorio]]
+    - [[Plataforma LMS]]
 
 ## Documentación de apoyo
 
