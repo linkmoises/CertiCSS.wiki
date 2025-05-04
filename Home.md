@@ -18,7 +18,7 @@ Esta es la documentación oficial de **CertiCSS**, una aplicación diseñada esp
     - [[Preregistrar participante]]
 - [[Contenidos]]
     - [[Repositorio]]
-    - [[Plataforma LMS]]
+    - [[Eventos digitales]]
 
 ## Documentación de apoyo
 
