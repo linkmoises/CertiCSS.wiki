@@ -1,0 +1,3 @@
+Las herramientas de contenido multimedia de los eventos están disponibles de forma contextual. Si el evento se desarrolla de forma **presencial**, estará disponible el **repositorio** para subir las presentaciones y archivos relacionados. Si el evento no es presencial, entonces estará disponible el LMS, desde donde se podrán subir enlaces, videoclases y archivos.
+
+En ambos casos, para el participante del evento, los enlaces estarán disponibles hasta 90 días después de la fecha de inicio del evento.
