@@ -19,6 +19,7 @@ Esta es la documentación oficial de **CertiCSS**, una aplicación diseñada esp
 - [[Contenidos]]
     - [[Repositorio]]
     - [[Eventos digitales]]
+    - [[Eventos abiertos]]
 
 ## Documentación de apoyo
 
