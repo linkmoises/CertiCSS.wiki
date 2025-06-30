@@ -4,7 +4,9 @@ La sección "Eventos" permite gestionar, visualizar y filtrar las actividades ac
 
 ### /tablero/eventos
 
-Descripción: Muestra el listado completo de todos los eventos disponibles en el sistema ordenados del más reciente al más antoguo. Es el punto de entrada principal para la navegación y gestión de eventos.
+Descripción: Muestra el listado completo de todos los eventos disponibles en el sistema ordenados del más reciente al más antiguo. Es el punto de entrada principal para la navegación y gestión de eventos. La vista de eventos se limita a 20 por página.
+
+![Tablero general de eventos](https://github.com/user-attachments/assets/3800c149-9149-4c71-8584-45ef337d492f)
 
 ### /tablero/eventos/proximos
 
