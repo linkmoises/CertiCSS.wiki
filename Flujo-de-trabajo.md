@@ -1,9 +1,22 @@
 Para llevar a cabo un evento con CertiCSS usarlo correctamente y aprovechar todos sus beneficios hay una serie de pasos a seguir. He ordenado esta sección con el trabajo que hay que hacer previo al evento, el trabajo dentro de la plataforma, el trabajo el día del evento y el post cierre del evento.
 
-## Trabajo previo
+## Workflow previo
 
-Para la correcta realización de un **Evento académico** de acuerdo a la normativa actual, se debe crear primero un PAD de la actividad. Este debe ser enviado al Departamento Nacional de Docencia e Investigación y el mismo debe ser refrendado por la autoridades para poder acceder al presupuesto de la planilla 624. En la sección plantillas podrá encontrar el documento necesario.
+Para la correcta realización de un **evento académico**, y en cumplimiento con la normativa vigente, es necesario iniciar el proceso con la elaboración del **PAD** (Plan de Acción Docente) correspondiente. Este documento debe ser enviado al Departamento Nacional de Docencia e Investigación y **refrendado** por las autoridades competentes (Jefe del Departamento Nacional de Docencia e Investigación y Director Médico o Jefe de Programa) para poder acceder al presupuesto asignado a la planilla 624. En la sección de plantillas encontrará el formato requerido para este paso.
 
-Una vez ha sido aprobado el PAD y devuelto en formato físico. Se debe enviar la **solicitud de Visto Bueno al INADEH** en el formato que ellos solicita. En la sección plantillas podrá encontrar el documento necesario. A esta solicitud hay que adjuntar un listado preliminar de participantes con los datos: nombre, cédula, cargo (en algunas ocasiones han solicitado los años de servicio). Este listado preliminar debe incluir el membrete de la institución y el sello de la unidad ejecutora. Tanto la **Solicitud de Visto Bueno** como el **Listado preliminar** deben ser enviado digitalizado a capacitacionvb@inadeh.edu.pa y el mismo será devuelto con el visto bueno correspondiente y el número de autorización. La duración de este trámite es variable, se ha reportado casos que en 2 días hacen la devolución así como 3-4 semanas en responder la solicitud.
+Una vez aprobado el PAD y devuelto en formato físico, debe gestionarse la **solicitud de Visto Bueno al INADEH** utilizando el formulario oficial disponible también en la sección de plantillas. A dicha solicitud debe adjuntarse un **listado preliminar de participantes**, que incluya nombre, cédula, cargo (y en algunas ocasiones, los años de servicio). Este listado debe llevar el _membrete de la institución_ y el _sello de la unidad ejecutora_.
 
-Una vez devuelto el documento, se debe hacer la hoja de trámite para la requisición correspondiente. Se debe adjuntar a esta solicitud el menú de alimentación detallado y los precios aproximados, una cotización de la alimentación dirigida a la unidad ejecutora, el programa del evento, el listado preliminar de participantes y cualquier otra cotización que fuera necesaria (docencias por personal externo a la CSS como BLS, ACLS, etc). Este trámite toma en promedio 1 mes mientras hace el recorrido por la unidad ejecutora y pasa el control fiscal.
+Tanto la solicitud de Visto Bueno como el listado preliminar deben enviarse escaneados al correo electrónico: capacitacionvb@inadeh.edu.pa. Una vez revisada, la documentación será devuelta con el Visto Bueno correspondiente y el número de autorización. El tiempo de respuesta es variable: se han reportado casos con respuesta en dos días, aunque en otros puede demorar entre tres y cuatro semanas.
+
+Con el Visto Bueno en mano, debe elaborarse la hoja de trámite para la requisición correspondiente. A esta solicitud se deben adjuntar los siguientes documentos:
+
+* Menú de alimentación detallado con precios aproximados.
+* Cotización dirigida a la unidad ejecutora.
+* Programa preliminar del evento.
+* Listado preliminar de participantes.
+* Cualquier otra cotización necesaria (por ejemplo, capacitaciones externas como BLS, ACLS, etc.).
+
+Este trámite suele tomar aproximadamente un mes, considerando el recorrido interno por la unidad ejecutora y el control fiscal.
+
+## Workflow en CertiCSS
+
