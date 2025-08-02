@@ -27,3 +27,5 @@ Una vez se tienen todos los documentos, se puede publicar el mismo (esto es lo r
 Una vez se ha creado o guardado el evento en la plataforma, debes añadir tu usuario al mismo como organizador (esto hará que se generé tu certificado de organizador del evento). A continuación debes añadir los ponentes en la sección correspondiente. Si deseas añadir un coorganizador (debe ser un usuario dentro de CertiCSS) este podrá gestionar también el evento y editarlo. Si deseas asignar un personal de apoyo logístico, puedes crearle un usuario en la sección de Usuarios y añadirlos a la actividad, esto permitirá que puedan corregir los datos de los participantes en caso de error.
 
 ## El día del evento
+
+El día del evento debes ingresar a la plataforma CertiCSS y abrir el enlace de la actividad que dice **QR registro**, esto mostrará en pantalla la página con el código QR que pueden escanear los participantes y registrar sus datos. Deberán escribir el **código OTP** el cual cambia cada 90 segundos (esto con el fin de garantizar que las personas se encuentran en el evento).
