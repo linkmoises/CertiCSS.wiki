@@ -11,6 +11,7 @@ Esta es la documentación oficial de **CertiCSS**, una aplicación diseñada esp
     - [[Plantillas]]
     - [[Herramientas]]
     - [[Métricas]]
+- [[Flujo de trabajo]]
 - [[Acciones]]
     - [[Crear evento]]
     - [[Crear usuario]]
