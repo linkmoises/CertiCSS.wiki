@@ -16,7 +16,8 @@ Con el Visto Bueno en mano, debe elaborarse la hoja de trámite para la requisic
 * Listado preliminar de participantes.
 * Cualquier otra cotización necesaria (por ejemplo, capacitaciones externas como BLS, ACLS, etc.).
 
-Este trámite suele tomar aproximadamente un mes, considerando el recorrido interno por la unidad ejecutora y el control fiscal.
+Este trámite suele tomar aproximadamente un mes, considerando el recorrido interno por la unidad ejecutora, el control fiscal hasta que se realiza el acto público en Panamá Compra.
 
 ## Workflow en CertiCSS
 
+Una vez que el proceso anterior está activo, se puede publicar el mismo en la plataforma CertiCSS. Solo hay que ingresar a la misma y crear un evento nuevo. Para que todo funcione correctamente se deben adjuntar en el formulario de creación de eventos, los siguiente documentos: programa del evento (en PDF), plantilla de certificado del evento con firmas autorizadas (en PDF), afiche o arte del evento (imagen cuadrada por lo menos 1000x1000 px en formato JPG). Una vez se tienen todos los documentos, se puede publicar el mismo (esto es lo recomendado); sin embargo, se pueden subir los datos del evento y guardarlos como borrador (esto permite guardar sin que se publiquen); ó se puede publicar directamente, pero esto hará que aparezca el evento con un arte genérico y si no se suben los documentos adicionales, el día del evento no se podrán descargar los certificados de parte de los asistentes.
