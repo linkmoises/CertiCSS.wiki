@@ -1,0 +1,7 @@
+Para llevar a cabo un evento con CertiCSS usarlo correctamente y aprovechar todos sus beneficios hay una serie de pasos a seguir. He ordenado esta sección con el trabajo que hay que hacer previo al evento, el trabajo dentro de la plataforma, el trabajo el día del evento y el post cierre del evento.
+
+## Trabajo previo
+
+Para la correcta realización de un **Evento académico** de acuerdo a la normativa actual, se debe crear primero un PAD de la actividad. Este debe ser enviado al Departamento Nacional de Docencia e Investigación y el mismo debe ser refrendado por la autoridades para poder acceder al presupuesto de la planilla 624. En la sección plantillas podrá encontrar el documento necesario.
+
+Una vez ha sido aprobado el PAD y devuelto en formato físico. Se debe enviar la **solicitud de Visto Bueno al INADEH** en el formato que ellos solicita. En la sección plantillas podrá encontrar el documento necesario. A esta solicitud hay que adjuntar un listado preliminar de participantes con los datos: nombre, cédula, cargo (en algunas ocasiones han solicitado los años de servicio). Este listado preliminar debe incluir el membrete de la institución y el sello de la unidad ejecutora. Tanto la **Solicitud de Visto Bueno** como el **Listado preliminar** deben ser enviado digitalizado a capacitacionvb@inadeh.edu.pa y el mismo será devuelto con el visto bueno correspondiente y el número de autorización.
