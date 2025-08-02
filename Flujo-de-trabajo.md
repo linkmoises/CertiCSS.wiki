@@ -29,3 +29,8 @@ Una vez se ha creado o guardado el evento en la plataforma, debes añadir tu usu
 ## El día del evento
 
 El día del evento debes ingresar a la plataforma CertiCSS y abrir el enlace de la actividad que dice **QR registro**, esto mostrará en pantalla la página con el código QR que pueden escanear los participantes y registrar sus datos. Deberán escribir el **código OTP** el cual cambia cada 90 segundos (esto con el fin de garantizar que las personas se encuentran en el evento). A medida que se registren podrás ver en la plataforma el número de participantes y sus respectivos datos.
+
+<img alt="Captura desde 2025-08-02 16-39-45" src="https://github.com/user-attachments/assets/4d89fd4e-ed48-43ca-b748-1ad519010912" />
+
+<img alt="Captura desde 2025-08-02 16-39-50" src="https://github.com/user-attachments/assets/69ac0d41-f469-430d-ba52-282de087924c" />
+
