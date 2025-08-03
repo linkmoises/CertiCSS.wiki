@@ -39,4 +39,47 @@ Esta sección muestra los **informes consolidados de eventos cerrados**, permiti
 - Algunos indicadores (como satisfacción general, calidad del contenido, aplicabilidad práctica, etc.) **dependen de que los participantes completen la encuesta de finalización**.  
   Si no se alcanza una muestra representativa (mínimo sugerido: 30 respuestas para eventos >50 personas), **estos indicadores pueden ser poco confiables para análisis**.
 
-> 📌 **Importante:** Los informes pueden ser usados como evidencia en auditorías internas o externas.
+---
+
+### 🌍 Informes regionales
+
+Esta sección permite a los **coordinadores regionales** y usuarios con roles superiores (como DENADOI) acceder a una **visión estadística global** de todos los eventos realizados dentro de su **región de salud**.
+
+#### 📊 Información disponible:
+
+- Número total de eventos organizados en la región.
+- Participación acumulada por evento.
+- Distribución de horas académicas ofrecidas.
+- Métricas agregadas por categoría, modalidad, unidad ejecutora y perfil profesional.
+- Indicadores de satisfacción (cuando estén disponibles).
+
+#### 📋 Listado de eventos
+
+Se muestra un listado completo de los eventos realizados en la región, incluyendo para cada uno:
+
+- Título del evento
+- Fecha de realización
+- Número de participantes registrados
+- Modalidad y categoría
+- Enlace al **informe avanzado** de cada evento
+
+> 🔒 **Acceso restringido:** Esta sección es visible **solo para coordinadores regionales** y usuarios con permisos a nivel nacional.
+
+> 📌 **Utilidad:** Los informes regionales son clave para evaluar el cumplimiento de metas académicas regionales y apoyar la planificación estratégica de nuevas actividades.
+
+---
+
+### 🇵🇦 Informe nacional *(en desarrollo)*
+
+La sección de **Informe nacional** proporcionará una **visión global acumulada** de todos los eventos académicos registrados en la plataforma **CertiCSS** a nivel nacional, con estadísticas agrupadas por **año calendario**.
+
+#### 🧮 ¿Qué mostrará esta sección?
+
+- Total de eventos realizados por año
+- Acumulado de participantes a nivel nacional
+- Distribución por región, modalidad y categoría
+- Principales perfiles profesionales participantes
+
+> 🛠️ **Estado:** Esta funcionalidad se encuentra actualmente en desarrollo y será habilitada próximamente para usuarios del **Departamento Nacional de Docencia e Investigación (DENADOI)** y autoridades académicas con permisos de nivel nacional.
+
+> 📌 **Objetivo:** Proveer herramientas de análisis que permitan evaluar el impacto de las actividades académicas a nivel país y facilitar la toma de decisiones estratégicas institucionales.
