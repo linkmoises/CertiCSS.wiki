@@ -2,3 +2,5 @@ Las **acciones** de la plataforma CertiCSS son los procesos que involucran la cr
 
 - **Crear o editar eventos**
 - **Crear usuarios**
+- **Editar participantes**
+- **Asignar coorganizadores o personal de apoyo**
