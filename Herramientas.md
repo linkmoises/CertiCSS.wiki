@@ -14,7 +14,13 @@ El aleatorizador es un generador de números aleatorios que puede utilizarse par
 
 ## Música ambiental
 
-El módulo de música ambiental permite reproducir una selección de pistas para amenizar el ambiente antes del inicio de las ponencias, durante recesos o en actividades informales. Es especialmente útil para crear una atmósfera agradable y profesional. Por el momento hemos incluido una selección de pistas aunque a futuro dependiendo de que tanto se use la función pensamos en permitir la subida de contenido de audio. Por el momento la selección musical es la siguiente:
+El módulo de música ambiental permite reproducir una selección de pistas para amenizar el ambiente antes del inicio de las ponencias, durante recesos o en actividades informales. Es especialmente útil para crear una atmósfera agradable y profesional. Por el momento hemos incluido una selección de pistas aunque a futuro dependiendo de que tanto se use la función pensamos en permitir la subida de contenido de audio. 
 
+De acuerdo a la literatura existente, se sabe que usar música ambiental instrumental antes del inicio o durante recesos mejora el estado de ánimo y reduce distracciones. Los géneros especialmente eficaces en este cometido son música clásica moderna instrumental a ritmo de 60 BPM. Se debe considerar mantener el volumen bajo (30–40%) y evitar interrupciones bruscas de ritmo y evitar música con letra en el idioma del público para no interferir en tareas verbales.
+
+Por el momento la selección musical es la siguiente:
+
+- Covers de música moderna en piano instrumental
+- Covers de música jazz instrumental 
 - 6 Suites para violonchelo - J. S. Bach
 - Sonatas y partitas para violín solo - J. S. Bach
