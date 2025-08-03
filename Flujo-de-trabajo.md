@@ -28,9 +28,26 @@ Una vez se ha creado o guardado el evento en la plataforma, debes añadir tu usu
 
 ## El día del evento
 
-El día del evento debes ingresar a la plataforma CertiCSS y abrir el enlace de la actividad que dice **QR registro**, esto mostrará en pantalla la página con el código QR que pueden escanear los participantes y registrar sus datos. Deberán escribir el **código OTP** el cual cambia cada 90 segundos (esto con el fin de garantizar que las personas se encuentran en el evento). A medida que se registren podrás ver en la plataforma el número de participantes y sus respectivos datos.
+El día del evento, debes ingresar a la plataforma **CertiCSS** y abrir el enlace de la actividad identificado como **QR registro**. Esto mostrará en pantalla un código QR que los participantes pueden escanear para registrar sus datos.
 
-<img alt="Captura desde 2025-08-02 16-39-45" src="https://github.com/user-attachments/assets/4d89fd4e-ed48-43ca-b748-1ad519010912" />
+Durante el proceso de registro, cada persona deberá ingresar un **código OTP** que se actualiza cada 90 segundos (de acuerdo a nuestros registros cerca del 97% de los participantes se registran en tiempo inferior a este tiempo). Este mecanismo permite verificar que los asistentes se encuentren realmente presentes en el lugar del evento. A medida que los participantes se registren, podrás visualizar en la plataforma tanto el número de asistentes como sus datos individuales.
 
-<img alt="Captura desde 2025-08-02 16-39-50" src="https://github.com/user-attachments/assets/69ac0d41-f469-430d-ba52-282de087924c" />
+La disposición de las pantallas para proyección y registro puede ajustarse según la disponibilidad en el sitio del evento.
 
+### Configuración ideal - Mesa principal
+
+Al inicio de los eventos, es común establecer una mesa principal para autoridades e invitados especiales durante la inauguración. En esta etapa, una disposición como la que se muestra a continuación permite proyectar el QR de registro hacia los participantes que se encuentran dentro del salón, así como hacia aquellos que estén ingresando desde el exterior. Del mismo modo se puede proyectar el programa del evento y el carrusel de actividades para promocionar próximos eventos.
+
+![Disposición de salón con mesa principal](https://github.com/user-attachments/assets/4d89fd4e-ed48-43ca-b748-1ad519010912)
+
+### Configuracion ideal - Salón de conferencias
+
+Durante las ponencias, esta configuración incorpora hasta cinco pantallas, incluyendo una para control de tiempo por parte del expositor. Además, se habilitan pantallas externas al recinto para facilitar el registro de participantes que llegan en distintos momentos.
+
+![Disposición con mesa principal](https://github.com/user-attachments/assets/69ac0d41-f469-430d-ba52-282de087924c)
+
+### Configuración mínima
+
+Las configuraciones anteriores representan escenarios ideales, que suelen ser viables en espacios como el auditorio y los salones de posgrado de Ciudad de la Salud. Sin embargo, no todos los eventos se realizan en estos lugares, ni todos los sitios cuentan con una infraestructura similar.
+
+Por ello, proponemos una configuración mínima recomendada, que incluye al menos una pantalla externa para el registro y una pantalla interna para proyección, adaptándose así a contextos con recursos limitados.
