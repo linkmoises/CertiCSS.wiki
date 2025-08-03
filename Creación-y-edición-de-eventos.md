@@ -16,6 +16,7 @@ La plataforma **CertiCSS** permite crear y editar eventos académicos a través 
 | **Categoría** | Tipo de actividad (ej. conferencia, taller, jornada, seminario, etc.). |
 | **Cupos disponibles** | Número total de participantes que podrán inscribirse. |
 | **Carga horaria académica** | Duración total del evento en horas académicas. |
+| **Descripción** | Breve resumen de la actividad (máximo 255 caracteres). Se sugiere destacar objetivos, público meta o enfoque. |
 
 ---
 
@@ -28,11 +29,10 @@ La plataforma **CertiCSS** permite crear y editar eventos académicos a través 
 
 ---
 
-### 🧾 Descripción y materiales del evento
+### 🧾 Documentos del evento
 
 | Campo | Descripción |
 |-------|-------------|
-| **Descripción** | Breve resumen de la actividad (máximo 255 caracteres). Se sugiere destacar objetivos, público meta o enfoque. |
 | **Afiche del evento** | Imagen promocional del evento en formato cuadrado. Tamaño sugerido: **1000×1000 px**. |
 | **Fondo de pantalla de registro** | Imagen que se mostrará en el fondo durante el proceso de registro. Tamaño sugerido: **1920×1080 px**. |
 | **Programa del evento (PDF)** | Archivo con la agenda o cronograma oficial. Solo se permite formato **PDF**. |
@@ -44,7 +44,7 @@ La plataforma **CertiCSS** permite crear y editar eventos académicos a través 
 
 | Campo | Descripción |
 |-------|-------------|
-| **Estado de publicación** | Determina si el evento está visible al público. Puede estar en borrador, publicado, archivado, etc. |
+| **Estado de publicación** | Determina si el evento está visible al público. Puede estar en borrador, publicado |
 
 ---
 
