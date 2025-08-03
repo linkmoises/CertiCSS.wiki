@@ -26,7 +26,7 @@ Una vez se tienen todos los documentos, se puede publicar el mismo (esto es lo r
 
 Una vez se ha creado o guardado el evento en la plataforma, debes añadir tu usuario al mismo como organizador (esto hará que se generé tu certificado de organizador del evento). A continuación debes añadir los ponentes en la sección correspondiente. Si deseas añadir un coorganizador (debe ser un usuario dentro de CertiCSS) este podrá gestionar también el evento y editarlo. Si deseas asignar un personal de apoyo logístico, puedes crearle un usuario en la sección de Usuarios y añadirlos a la actividad, esto permitirá que puedan corregir los datos de los participantes en caso de error.
 
-## workflow el día del evento
+## Workflow el día del evento
 
 El día del evento, debes ingresar a la plataforma **CertiCSS** y abrir el enlace de la actividad identificado como **QR registro**. Esto mostrará en pantalla un código QR que los participantes pueden escanear para registrar sus datos.
 
@@ -80,6 +80,8 @@ Un porcentaje similar de participantes suele reportar que no pueden visualizar s
 
 En el ciclo del evento dentro de la plataforma, este atraviesa por varios estados: borrador, publicado, en curso, finalizado. Algunos de estos estados los asigna la plataforma CertiCSS, otros controlan que aparezcan o no en el sitio web. Para cuando un evento finaliza tenemos el estado **cerrado**. 
 
-Cuando un evento es cerrado, saltará un mensaje de confirmación alertando la acción, esto es una medida precautoria ya que al cerrar el evento, no se podrán hacer más ediciones al mismo ni a los participantes. Una vez hecho esto, se mostrará el evento en el listado de métricas con su respectivo informe avanzado.
+Cuando un evento es **cerrado**, saltará un mensaje de confirmación alertando la acción, esto es una medida precautoria ya que al cerrar el evento, no se podrán hacer más ediciones al mismo ni a los participantes. Una vez hecho esto, se mostrará el evento en el listado de métricas con su respectivo informe avanzado y se podrán descargar los datasets de participantes y encuesta en caso querer realizar algún análisis avanzado.
+
+## Notas finales
 
 La correcta disposición del entorno físico, la proyección oportuna de los códigos QR, el acompañamiento activo por parte del personal de apoyo y una comunicación constante con los participantes son elementos clave para garantizar un uso fluido de la plataforma CertiCSS. Aún en condiciones mínimas de infraestructura, es posible lograr una experiencia satisfactoria tanto para los asistentes como para los organizadores, siempre que se implementen buenas prácticas operativas y se prevean los posibles puntos críticos del proceso.
