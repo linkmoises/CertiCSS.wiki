@@ -1,6 +1,6 @@
 Para llevar a cabo un evento con CertiCSS usarlo correctamente y aprovechar todos sus beneficios hay una serie de pasos a seguir. He ordenado esta sección con el trabajo que hay que hacer previo al evento, el trabajo dentro de la plataforma, el trabajo el día del evento y el post cierre del evento.
 
-## Workflow previo
+## Workflow previo al evento
 
 Para la correcta realización de un **evento académico**, y en cumplimiento con la normativa vigente, es necesario iniciar el proceso con la elaboración del **PAD** (Plan de Acción Docente) correspondiente. Este documento debe ser enviado al Departamento Nacional de Docencia e Investigación y **refrendado** por las autoridades competentes (Jefe del Departamento Nacional de Docencia e Investigación y Director Médico o Jefe de Programa) para poder acceder al presupuesto asignado a la planilla 624. En la sección de plantillas encontrará el formato requerido para este paso.
 
@@ -26,7 +26,7 @@ Una vez se tienen todos los documentos, se puede publicar el mismo (esto es lo r
 
 Una vez se ha creado o guardado el evento en la plataforma, debes añadir tu usuario al mismo como organizador (esto hará que se generé tu certificado de organizador del evento). A continuación debes añadir los ponentes en la sección correspondiente. Si deseas añadir un coorganizador (debe ser un usuario dentro de CertiCSS) este podrá gestionar también el evento y editarlo. Si deseas asignar un personal de apoyo logístico, puedes crearle un usuario en la sección de Usuarios y añadirlos a la actividad, esto permitirá que puedan corregir los datos de los participantes en caso de error.
 
-## El día del evento
+## workflow el día del evento
 
 El día del evento, debes ingresar a la plataforma **CertiCSS** y abrir el enlace de la actividad identificado como **QR registro**. Esto mostrará en pantalla un código QR que los participantes pueden escanear para registrar sus datos.
 
@@ -62,11 +62,11 @@ En eventos donde solo se cuente con una pantalla de proyección, esta deberá ut
 
 ### Encuesta
 
-De acuerdo con nuestras observaciones y experiencias en eventos de prueba, la plataforma **CertiCSS** incorpora una encuesta de finalización de actividades. Al ser respondida por los participantes, esta encuesta permite generar diversos indicadores que se integran al informe avanzado del evento.
+**CertiCSS** incorpora una encuesta de finalización de actividades, al ser respondida por los participantes, esta encuesta permite generar diversos indicadores que se integran al informe avanzado del evento.
 
 El momento más adecuado para mostrar el **QR de cierre** es durante el almuerzo; sin embargo, el personal de apoyo y los organizadores deben realizar recordatorios frecuentes para lograr que un número significativo de asistentes complete la encuesta. En eventos con más de 50 participantes, se recomienda alcanzar al menos 30 respuestas para contar con una muestra estadísticamente representativa.
 
-### Cierre del evento
+### Finalización del evento
 
 Al momento de la clausura del evento y durante las palabras de agradecimiento, se debe ofrecer a los participantes una breve explicación sobre cómo descargar su certificado de participación y la constancia de asistencia. Usualmente, se solicita a uno de los asistentes que facilite su número de cédula, con el fin de realizar una demostración en vivo del proceso para obtener ambos documentos.
 
@@ -75,5 +75,11 @@ En este espacio también se debe aprovechar para reiterar la invitación a compl
 Con base en experiencias anteriores, se ha observado que entre el 3 % y el 5 % de los participantes presentan algún grado de dificultad para completar el registro. En estos casos, es recomendable volver a mostrar el **QR de registro** o brindar acompañamiento personalizado para que puedan finalizar el proceso y posteriormente acceder a sus documentos.
 
 Un porcentaje similar de participantes suele reportar que no pueden visualizar sus certificados o constancias. En la mayoría de los casos, esto se debe a errores de tipeo al ingresar su número de cédula durante el registro. Estas situaciones pueden resolverse fácilmente desde el **listado de participantes** disponible dentro de la plataforma CertiCSS, corrigiendo la información ingresada.
+
+## Workflow post evento
+
+En el ciclo del evento dentro de la plataforma, este atraviesa por varios estados: borrador, publicado, en curso, finalizado. Algunos de estos estados los asigna la plataforma CertiCSS, otros controlan que aparezcan o no en el sitio web. Para cuando un evento finaliza tenemos el estado **cerrado**. 
+
+Cuando un evento es cerrado, saltará un mensaje de confirmación alertando la acción, esto es una medida precautoria ya que al cerrar el evento, no se podrán hacer más ediciones al mismo ni a los participantes. Una vez hecho esto, se mostrará el evento en el listado de métricas con su respectivo informe avanzado.
 
 La correcta disposición del entorno físico, la proyección oportuna de los códigos QR, el acompañamiento activo por parte del personal de apoyo y una comunicación constante con los participantes son elementos clave para garantizar un uso fluido de la plataforma CertiCSS. Aún en condiciones mínimas de infraestructura, es posible lograr una experiencia satisfactoria tanto para los asistentes como para los organizadores, siempre que se implementen buenas prácticas operativas y se prevean los posibles puntos críticos del proceso.
