@@ -99,6 +99,8 @@ En el ciclo del evento dentro de la plataforma, este atraviesa por varios estado
 
 Cuando un evento es **cerrado**, saltará un mensaje de confirmación alertando la acción, esto es una medida precautoria ya que al cerrar el evento, no se podrán hacer más ediciones al mismo ni a los participantes. Una vez hecho esto, se mostrará el evento en el listado de métricas con su respectivo informe avanzado y se podrán descargar los datasets de participantes y encuesta en caso querer realizar algún análisis avanzado.
 
+![Evento cerrado](https://github.com/user-attachments/assets/60814f9d-6b40-4f29-86aa-b8bb98fe88d0)
+
 ## Notas finales
 
 La correcta disposición del entorno físico, la proyección oportuna de los códigos QR, el acompañamiento activo por parte del personal de apoyo y una comunicación constante con los participantes son elementos clave para garantizar un uso fluido de la plataforma CertiCSS. Aún en condiciones mínimas de infraestructura, es posible lograr una experiencia satisfactoria tanto para los asistentes como para los organizadores, siempre que se implementen buenas prácticas operativas y se prevean los posibles puntos críticos del proceso.
