@@ -30,9 +30,14 @@ Una vez se ha creado o guardado el evento en la plataforma, debes añadir tu usu
 
 El día del evento, debes ingresar a la plataforma **CertiCSS** y abrir el enlace de la actividad identificado como **QR registro**. Esto mostrará en pantalla un código QR que los participantes pueden escanear para registrar sus datos.
 
+![Enlace a QR Registro](https://github.com/user-attachments/assets/e437e516-b6ee-4de2-8a53-d44d0be2a9b6)
+
 ### Proceso de registro
 
-Durante el proceso de registro, cada persona deberá ingresar un **código OTP** que se actualiza cada 90 segundos (de acuerdo a nuestros registros cerca del 97% de los participantes se registran en tiempo inferior a este tiempo). Este mecanismo permite verificar que los asistentes se encuentren realmente presentes en el lugar del evento. A medida que los participantes se registren, podrás visualizar en la plataforma tanto el número de asistentes como sus datos individuales.
+Durante el proceso de registro, cada persona deberá ingresar un **código OTP** que se actualiza cada 90 segundos (de acuerdo a nuestros registros cerca del 97% de los participantes se registran en tiempo inferior a este). Este mecanismo permite verificar que los asistentes se encuentren realmente presentes en el lugar del evento. A medida que los participantes se registren, podrás visualizar en la plataforma tanto el número de asistentes como sus datos individuales.
+
+![Pantalla de registro con código OTP](https://github.com/user-attachments/assets/4dd8533f-cdb0-4233-a7df-359a2ba54444)
+
 
 La disposición de las pantallas para proyección y registro puede ajustarse según la disponibilidad en el sitio del evento.
 
@@ -65,6 +70,8 @@ En eventos donde solo se cuente con una pantalla de proyección, esta deberá ut
 **CertiCSS** incorpora una encuesta de finalización de actividades, al ser respondida por los participantes, esta encuesta permite generar diversos indicadores que se integran al informe avanzado del evento.
 
 El momento más adecuado para mostrar el **QR de cierre** es durante el almuerzo; sin embargo, el personal de apoyo y los organizadores deben realizar recordatorios frecuentes para lograr que un número significativo de asistentes complete la encuesta. En eventos con más de 50 participantes, se recomienda alcanzar al menos 30 respuestas para contar con una muestra estadísticamente representativa.
+
+![QR de cierre](https://github.com/user-attachments/assets/07d24575-5c34-4ab8-a739-a83d3d416b6e)
 
 ### Finalización del evento
 
