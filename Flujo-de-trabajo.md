@@ -83,6 +83,8 @@ Con base en experiencias anteriores, se ha observado que entre el 3 % y el 5 % d
 
 Un porcentaje similar de participantes suele reportar que no pueden visualizar sus certificados o constancias. En la mayoría de los casos, esto se debe a errores de tipeo al ingresar su número de cédula durante el registro. Estas situaciones pueden resolverse fácilmente desde el **listado de participantes** disponible dentro de la plataforma CertiCSS, corrigiendo la información ingresada.
 
+![Listado de participantes](https://github.com/user-attachments/assets/bc881061-669d-430b-85cf-13c50fd776b4)
+
 ## Workflow post evento
 
 En el ciclo del evento dentro de la plataforma, este atraviesa por varios estados: borrador, publicado, en curso, finalizado. Algunos de estos estados los asigna la plataforma CertiCSS, otros controlan que aparezcan o no en el sitio web. Para cuando un evento finaliza tenemos el estado **cerrado**. 
