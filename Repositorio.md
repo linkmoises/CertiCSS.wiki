@@ -15,6 +15,9 @@ Permite subir y organizar los contenidos de las ponencias en un solo lugar, faci
    - **Documento**: selecciona el archivo a subir (solo se admiten formatos: **PDF, PPT, PPTX**).
 3. Haz clic en **Subir archivo** para guardar el material en el repositorio del evento.
 
+![Subir archivos a repositorio](https://github.com/user-attachments/assets/964b3869-2c17-4df2-be48-f7b9407bd630)
+
+
 ---
 
 #### 📌 Consideraciones importantes
