@@ -24,7 +24,15 @@ Una vez que el proceso anterior está activo, se puede publicar el mismo en la p
 
 Una vez se tienen todos los documentos, se puede publicar el mismo (esto es lo recomendado); sin embargo, se pueden subir los datos del evento y guardarlos como borrador (esto permite guardar sin que se publiquen); ó se puede publicar directamente, pero esto hará que aparezca el evento con un arte genérico y si no se suben los documentos adicionales, el día del evento no se podrán descargar los certificados de parte de los asistentes.
 
-Una vez se ha creado o guardado el evento en la plataforma, debes añadir tu usuario al mismo como organizador (esto hará que se generé tu certificado de organizador del evento). A continuación debes añadir los ponentes en la sección correspondiente. Si deseas añadir un coorganizador (debe ser un usuario dentro de CertiCSS) este podrá gestionar también el evento y editarlo. Si deseas asignar un personal de apoyo logístico, puedes crearle un usuario en la sección de Usuarios y añadirlos a la actividad, esto permitirá que puedan corregir los datos de los participantes en caso de error.
+Una vez se ha creado o guardado el evento en la plataforma, debes añadir tu usuario al mismo como organizador (esto hará que se generé tu certificado de organizador del evento).
+
+![Añadir como organizador](https://github.com/user-attachments/assets/d1b21f6a-27c4-455f-8e6e-2609f7d387f8)
+
+ A continuación debes añadir los **ponentes** en la sección correspondiente. Si deseas añadir un **coorganizador** (debe ser un usuario dentro de CertiCSS) este podrá gestionar también el evento y editarlo.
+
+![Añadiendo coorganizadores y ponentes](https://github.com/user-attachments/assets/306efe62-ae85-48ab-887b-33d8d2478001)
+
+Si deseas asignar un personal de apoyo logístico, puedes crearle un usuario en la sección de Usuarios y añadirlos a la actividad, esto permitirá que puedan corregir los datos de los participantes en caso de error.
 
 ## Workflow el día del evento
 
