@@ -97,9 +97,11 @@ Un porcentaje similar de participantes suele reportar que no pueden visualizar s
 
 En el ciclo del evento dentro de la plataforma, este atraviesa por varios estados: borrador, publicado, en curso, finalizado. Algunos de estos estados los asigna la plataforma CertiCSS, otros controlan que aparezcan o no en el sitio web. Para cuando un evento finaliza tenemos el estado **cerrado**. 
 
-Cuando un evento es **cerrado**, saltará un mensaje de confirmación alertando la acción, esto es una medida precautoria ya que al cerrar el evento, no se podrán hacer más ediciones al mismo ni a los participantes. Una vez hecho esto, se mostrará el evento en el listado de métricas con su respectivo informe avanzado y se podrán descargar los datasets de participantes y encuesta en caso querer realizar algún análisis avanzado.
+Cuando un evento es **cerrado**, saltará un mensaje de confirmación alertando la acción, esto es una medida precautoria ya que al cerrar el evento, no se podrán hacer más ediciones al mismo ni a los participantes y desaparecerán las opciones para añadir ponentes y coorganizadores.
 
 ![Evento cerrado](https://github.com/user-attachments/assets/60814f9d-6b40-4f29-86aa-b8bb98fe88d0)
+
+Una vez hecho esto, se mostrará el evento en el listado de métricas con su respectivo informe avanzado y se podrán descargar los datasets de participantes y encuesta en caso querer realizar algún análisis avanzado.
 
 ## Notas finales
 
