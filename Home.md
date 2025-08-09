@@ -19,6 +19,7 @@ Esta es la documentación oficial de **CertiCSS**, una aplicación diseñada esp
     - [[Registro de ponentes]]
 - [[Contenidos]]
     - [[Repositorio]]
+    - [[Pósteres científicos]]
     - [[LMS]]
     - [[Bancos de preguntas]]
 
