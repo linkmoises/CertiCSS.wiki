@@ -20,7 +20,7 @@ Esta es la documentación oficial de **CertiCSS**, una aplicación diseñada esp
     - [[Preregistro y control de entrega]]
 - [[Contenidos]]
     - [[Repositorio]]
-    - [[Pósteres científicos]]
+    - [[Concurso de investigación]]
     - [[LMS]]
     - [[Bancos de preguntas]]
 
