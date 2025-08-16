@@ -19,9 +19,12 @@ Esta es la documentación oficial de **CertiCSS**, una aplicación diseñada esp
     - [[Registro de ponentes]]
     - [[Sistema de asistencia controlada]]
         - [[Control de entrega de material didáctico]]
+    - [[Concurso de investigación]]
+        - [[Registro de concursantes]]
+        - [[Registro de jurados]]
+        - [[Evaluación de trabajos]]
 - [[Contenidos]]
     - [[Repositorio]]
-    - [[Concurso de investigación]]
     - [[LMS]]
     - [[Bancos de preguntas]]
 
