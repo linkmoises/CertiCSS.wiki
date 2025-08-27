@@ -28,4 +28,4 @@ Esto es especialmente útil para corregir errores de tipeo en el número de céd
 
 ---
 
-> ⚠️ **Importante:** La exactitud de los datos es fundamental para la generación de certificados y reportes del evento. Tener en cuenta que una vez cerrado el evento no se podrán editar no añadir nuevos participantes a un evento.
+> ⚠️ **Importante:** La exactitud de los datos es fundamental para la generación de certificados y reportes del evento. Tener en cuenta que una vez cerrado el evento no se podrán editar ni añadir nuevos participantes a un evento.
