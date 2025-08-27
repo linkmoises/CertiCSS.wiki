@@ -12,6 +12,8 @@ En CertiCSS, los datos de los participantes registrados en un evento pueden ser 
 
 Esto es especialmente útil para corregir errores de tipeo en el número de cédula, nombres incompletos o asignación incorrecta de unidad o región.
 
+> ⚠️ **Importante:** Para poder editar el listado de participantes, debe estar añadido el usuario que pueda realizar las correcciones, de lo contrario se verá el mensaje 'sin permisos de edición'
+
 ---
 
 ### 📝 Campos editables
