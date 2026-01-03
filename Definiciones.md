@@ -56,6 +56,9 @@ Para comprender el funcionamiento del sitio web y la estructura de sus distintas
 **Diplomado**
 :    Programa académico de mediana a larga duración que otorga una certificación formal. Suele constar de múltiples módulos o unidades temáticas, dirigido a formación o actualización especializada.
 
+**Inducción**
+:    Actividad formativa dirigida al personal que ingresa por primera vez, orientada a presentar la estructura institucional, la dinámica de trabajo, los procesos operativos y las responsabilidades propias del rol dentro de la unidad.
+
 **Jornada**
 :    Evento académico de corta duración (habitualmente 1-2 días) enfocado en actualizar conocimientos sobre un tema o área particular.
 
